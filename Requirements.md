@@ -2,15 +2,15 @@ In this wiki, we'll be defining the main project requirements.
 
 ### Definitions & Abbreviations 
 
-* User: A general user of the system
-* Teacher: A user of the system with the role of the teacher
-* Learner: A user of the system with the role of the learner
-* Topic: A general category of a discussion created by a teacher for learners to explore
-* Glossary: Collection of distinctive explanations regarding to the elements described within the Topic
-* Learning-Path: A consecutive collection of Quizzes created by a teacher
-* Quiz: A collection of questions created by a teacher as a step of a Learning-Path
-* Quiz-Session: Session of a quiz where a learner can only have one chance to give answer to each question
-* API: [WikiData API](https://www.wikidata.org/wiki/Wikidata:Main_Page)
+* **User:** A general user of the system
+* **Teacher:** A user of the system with the role of the teacher
+* **Learner:** A user of the system with the role of the learner
+* **Topic:** A general category of a discussion created by a teacher for learners to explore
+* **Glossary:** Collection of distinctive explanations regarding to the elements described within the Topic
+* **Learning-Path:** A consecutive collection of Quizzes created by a teacher
+* **Quiz:** A collection of questions created by a teacher as a step of a Learning-Path
+* **Quiz-Session:** Session of a quiz where a learner can only have one chance to give answer to each question
+* **API:** [WikiData API](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 
 ### Requirements
 
