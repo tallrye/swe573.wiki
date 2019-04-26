@@ -8,9 +8,8 @@ In this wiki, we'll be defining the main project requirements.
 * **Topic:** A general category of a discussion created by a teacher for learners to explore
 * **Glossary:** Collection of Topics
 * **Wiki Content:** A wiki snippet created by the teacher
-* **Learning-Path:** A consecutive collection of Quizzes and/or content related to the Topic created by a teacher
-* **Quiz:** A collection of questions created by a teacher as a step of a Learning-Path
-* **Quiz-Session:** Session of a quiz where a learner can only have one chance to give answer to each question
+* **Learning-Path:** A consecutive collection of materials related to the Topic created by a teacher
+* **Quiz:** A collection of questions created by a teacher as a part of a Learning-Path
 * **API:** [WikiData API](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 
 ### Requirements
@@ -34,15 +33,15 @@ In this wiki, we'll be defining the main project requirements.
 
 **2.	Topic Requirements**
 
-2.1.	Glossary shall have items which are explorable by other teachers and learners
+2.1.	Glossary shall have items which are explorable by other users
 
-2.2.	A Topic shall have one or more Learning Paths
+2.2.	A Topic shall have a Learning Paths
 
 2.3.	A Learning Path shall have a quiz and/or a content
 
 2.4.	A Question shall only have one correct answer among its options
 
-2.5.	All users shall be able to browse Topics through the Glossary
+2.5.	All users shall be able to filter Topics through the Glossary
 
 2.6.	All users shall be able to click on a Topic and see the details of a Topic
 
@@ -51,7 +50,7 @@ In this wiki, we'll be defining the main project requirements.
 
 3.1.	Teacher shall be able to create a Topic with a title and short-description
 
-3.2.	Teacher shall be able to search from API to relate the keyword with specific Wiki entry
+3.2.	Teacher shall be able to relate a keyword with specific WikiData entry
 
 3.3.	Teacher shall be able to create a set of wiki-labels for a Topic from keyword-API matchings
 
@@ -74,19 +73,13 @@ In this wiki, we'll be defining the main project requirements.
 
 4.1.	A learner shall be able to click on a Topic and see the details of a Topic such as its short-description, Wiki-Content and the learning paths
 
-4.2.	A learner shall be able to take-on a Learning-Path and start with the first Step
+4.2.	A learner shall be able to take-on a Learning-Path
 
-4.3.	Learner shall not be able to enter to the next steps of a Learning-Path without passing the current step unless it is the first step
+4.3.	Learner shall be able to repeat a Quiz-Session if he/she fails 
 
-4.4.	Learner shall be able to repeat a Quiz-Session if he/she fails 
+4.4.	Learner shall be prompted to be successful or not when question is answered
 
-4.5.	Learner shall not be able to pass a Quiz without answering all the questions correctly within a single Quiz-Session
-
-4.6.	Quiz-Session shall be finished when all questions are answered by the learner
-
-4.7.	Learner shall be prompted to be successful or not when Quiz-Session is finished
-
-4.8.	Learner shall be notified when Learning-Path is completed
+4.5.	Learner shall be notified when Learning-Path is completed
 
 
 
